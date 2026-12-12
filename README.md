@@ -31,7 +31,7 @@ Open and closed pull requests are shown honestly; only merged work is marked **M
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| [google/XNNPACK](https://github.com/google/XNNPACK) | [Fix relative repository roots in compile command comparison #11992](https://github.com/google/XNNPACK/pull/11992) | Open |
+| [google/XNNPACK](https://github.com/google/XNNPACK) | [Fix relative repository roots in compile command comparison #11992](https://github.com/google/XNNPACK/pull/11992) | Merged |
 | [react/react-native](https://github.com/react/react-native) | [Fix CLI bundle output options and missing iOS asset catalog failures #59885](https://github.com/react/react-native/pull/59885) | Open |
 | [google/material-design-icons](https://github.com/google/material-design-icons) | [fix: propagate symbol asset download failures #2057](https://github.com/google/material-design-icons/pull/2057) | Open |
 | [google/styleguide](https://github.com/google/styleguide) | [docguide: fix reference links cross-reference in tables #1081](https://github.com/google/styleguide/pull/1081) | Merged |
@@ -42,6 +42,13 @@ Open and closed pull requests are shown honestly; only merged work is marked **M
 
 _Refreshed daily by GitHub Actions._
 <!-- OPEN-SOURCE:END -->
+
+### Bug reports and triage
+
+- **React Native** · [Missing iOS asset catalog #59871](https://github.com/react/react-native/issues/59871) and [ignored bundle options #59873](https://github.com/react/react-native/issues/59873). Published a template-based reproducer for both CLI failures.
+- **Material Design Icons** · [Symbol updater download failures #2055](https://github.com/google/material-design-icons/issues/2055). Reported how failed downloads could leave the version cache ahead of the assets.
+- **Google Styleguide** · [Broken Python and Markdown cross-references #1080](https://github.com/google/styleguide/issues/1080). Reported both broken links and contributed the Markdown fix.
+- **QuantConnect Lean** · [RollingWindow ordering regression #10049](https://github.com/QuantConnect/Lean/issues/10049). The maintainer credited me for reporting the bug and proposing a fix.
 
 ## Let’s collaborate
 
