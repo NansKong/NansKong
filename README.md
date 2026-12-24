@@ -31,6 +31,8 @@ Open and closed pull requests are shown honestly; only merged work is marked **M
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| [ShashankS1011/advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) | [Expose PDF page previews in the SDK #182](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/182) | Merged |
+| [ShashankS1011/advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) | [Expose ingestion jobs in the SDK #181](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/181) | Merged |
 | [react/react-native](https://github.com/react/react-native) | [Fix CLI bundle output options and missing iOS asset catalog failures #59885](https://github.com/react/react-native/pull/59885) | Open |
 | [google/XNNPACK](https://github.com/google/XNNPACK) | [Fix relative repository roots in compile command comparison #11992](https://github.com/google/XNNPACK/pull/11992) | Merged |
 | [google/material-design-icons](https://github.com/google/material-design-icons) | [fix: propagate symbol asset download failures #2057](https://github.com/google/material-design-icons/pull/2057) | Open |
